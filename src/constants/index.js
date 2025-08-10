@@ -6,8 +6,8 @@ export const navLinksdata = [
   },
   {
     _id: 1002,
-    title: "Features",
-    link: "features",
+    title: "Expertise",
+    link: "Expertise",
   },
   {
     _id: 1003,
@@ -19,6 +19,7 @@ export const navLinksdata = [
     title: "Resume",
     link: "resume",
   },
+
   // {
   //   _id: 1005,
   //   title: "Testimonial",

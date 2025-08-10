@@ -5,7 +5,7 @@ import { SiJavascript, SiDjango, SiPython } from "react-icons/si";
 
 const LeftBanner = () => {
     const [text] = useTypewriter({
-      words: ["Full Stack Developer.", "UI Designer.", "Software Engineer."],
+      words: ["Full Stack Developer.", "AI & Data Solution Developer.", "Software Engineer."],
       loop: true,
       typeSpeed: 20,
       deleteSpeed: 10,
@@ -19,7 +19,7 @@ const LeftBanner = () => {
           Hi, I'm <span className="text-designColor capitalize" style={{color:'rgb(0, 200, 235)'}}>Aima Arif</span>
         </h1>
         <h2 className="text-4xl font-bold text-white text-center">
-          a <span>{text}</span>
+          <span>{text}</span>
           <Cursor
             cursorBlinking="false"
             cursorStyle="|"
@@ -27,7 +27,7 @@ const LeftBanner = () => {
           />
         </h2>
         <p className="text-base font-bodyFont leading-6 tracking-wide text-center">
-        <div class="mx-50 max-w-xl mx-auto text-center">I specialize in building websites and e-commerce solutions for small and medium-sized businesses. I manage projects from start to finish, ensuring timely delivery and high standards with clear, open communication. Whether you need a website, an online store, or a digital strategy, I'm here to help. </div>
+        <div class="mx-50 max-w-xl mx-auto text-center text-justify">I design and build scalable, secure, and user-focused digital solutions using modern web technologies. My work spans from AI-powered solutions and data automation through web scraping to full-fledged web platforms—always delivered with clean, maintainable code. Whether collaborating with teams or working directly with clients, I focus on solving real problems, driving measurable impact, and continuously expanding my expertise.</div>
         </p>
       </div>
       <div className="flex flex-col xl:flex-row gap-6 lgl:gap-0 justify-between">

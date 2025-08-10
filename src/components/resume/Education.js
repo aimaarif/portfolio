@@ -20,7 +20,7 @@ const Education = () => {
             title="BS (Software Engineering)"
             subTitle="University of Agriculture Faisalabad"
             result="2021-2025"
-            des="Currently pursuing a comprehensive curriculum including courses in Web Development, Object-Oriented Programming, Operating Systems, Data Structures and Algorithms, and Machine Learning. Developed a strong foundation in software design, database systems, and network communication. Enhanced analytical skills through courses like Linear Algebra and Differential Equations."
+            des="Pursued a comprehensive curriculum including courses in Web Development, Object-Oriented Programming, Operating Systems, Data Structures and Algorithms, and Machine Learning. Developed a strong foundation in software design, database systems, and network communication. Enhanced analytical skills through courses like Linear Algebra and Differential Equations."
           />
           <ResumeCard
             title="FSC-Pre Engineering"

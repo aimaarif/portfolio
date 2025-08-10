@@ -16,38 +16,33 @@ const Features = () => {
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 xl:gap-10">
         <Card
           title="Backend Development"
-          des="Specialized in server-side software ensuring the website performs correctly, focusing on databases,
-           back-end logic, application programming interface (APIs), architecture, and servers."
+          des="I build robust, secure, and scalable server-side systems using Python, Django, and Firebase, ensuring smooth communication between applications, databases, and APIs. From designing application architecture to optimizing performance, I make sure everything runs efficiently behind the scenes."
          
         />
         <Card
-          title="Frontend Development"
-          des="Capable of creating designs and collabration with designers, optimize applications, 
-          develop features, and maintain brand consistency by building user-interactive interfaces"
+          title="AI & Automation"
+          des="I develop AI-powered solutions and automate workflows using Python, including web scraping for data collection and processing. These solutions save time, improve efficiency, and help turn raw data into actionable insights."
           icon={<AiFillAppstore />}
         />
         <Card
           title="DataBase Management"
-          des="I've the ability to design, develop, and administer complex databases using tools such as MySQL & MongoDB, ensuring that data is organized, secure, and readily accessible."
+          des="I design, manage, and optimize databases using MySQL and PostgreSQL, ensuring data is well-structured, secure, and quickly accessible. I also work with complex queries and database optimization for high performance."
           icon={<SiProgress />}
         />
         
         <Card
           title="Version Control"
-          des="Possess strong version control skills, with proficiency in tools such as Git. I effectively manage code repositories, track changes, and maintain a clean and organized codebase, ensuring smooth integration of new features, efficient bug fixes, and a robust development workflow"
+          des="I use Git to manage code efficiently, track changes, and collaborate effectively with teams. My workflow ensures clean, organized code and smooth integration of new features without disrupting existing systems."
           icon={<SiAntdesign />}
         />
         <Card
-          title="Hosting Websites"
-          des="Skilled in hosting websites, ensuring reliable and efficient deployment and maintenance of web applications.
-           My expertise includes setting up and configuring web servers, managing DNS settings, optimizing performance, 
-          and ensuring security."
+          title="Deployment & Hosting"
+          des="I deploy and maintain web applications on various hosting platforms, configure web servers, manage DNS, and ensure security. My focus is on reliable uptime, fast performance, and smooth updates."
           icon={<FaGlobe />}
         />
         <Card
           title="Problem Solving & Communication"
-          des="I excel in problem-solving, adeptly analyzing issues and implementing effective solutions. My strong communication skills enable clear and
-           efficient collaboration with team members, ensuring smooth project execution."
+          des="I identify problems quickly, design effective solutions, and communicate ideas clearly. Whether working solo or in a team, I ensure smooth coordination and successful project delivery."
           icon={<FaMobile />}
         />
       </div>

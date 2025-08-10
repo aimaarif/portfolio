@@ -17,21 +17,21 @@ const Experience = () => {
         <div className="mt-3 lgl:mt-6 w-full h-[700px] border-l-[6px] border-l-black border-opacity-30 flex flex-col gap-10">
         <ResumeCard
             title="Python Developer"
-            subTitle="Codsoft (Remote)"
-            result="Apr-May 2024"
-            des="Completed a hands-on Python Development Internship, where I developed practical applications, including a To-Do List manager, a password generator, and a rock-paper-scissors game. Gained experience in building user-friendly interfaces, secure tools, and efficient algorithms while enhancing problem-solving and coding skills."
-          />
-          <ResumeCard
-            title="Python Developer"
-            subTitle="CognoRise Info Tech (Remote)"
-            result="Mar-Apr 2024"
-            des="Developed multiple Python applications featuring user input handling, random data generation, and dynamic user interfaces. Implemented functionalities including secure password generation, and game logic algorithms. Managed state updates, data validation, and graphical user interfaces using libraries such as Tkinter. Enhanced problem-solving skills through practical application development and effective task management."
+            subTitle="DevAmaze"
+            result="Mar(2025)-July(2025)"
+            des="Built and optimized multiple web scraping tools to extract structured data from real estate, automotive, and business websites. I implemented smart solutions to handle rate limiting, IP blockage, and JavaScript-heavy pages using proxy rotation, request throttling, and headless browsers. Where available, I integrated APIs for more efficient and reliable data retrieval. My focus was on writing clean, modular code with strong error handling, ensuring robust and scalable scraping systems. These implementations significantly improved data accuracy, efficiency, and reliability across all projects."
           />
           <ResumeCard
             title="Web Developer"
+            subTitle="STO UAF"
+            result="May(2024)-Mar(2025)"
+            des="Developed and maintained Stouaf.com, the university’s official platform for student societies, enabling event management, memberships, and success story sharing. Collaborated with coordinators to create responsive, user-friendly interfaces and implemented a centralized participation database to boost engagement and streamline operations."
+            />
+          <ResumeCard
+            title="Web Developer"
             subTitle="Nexus Info (Remote)"
-            result="Feb-Mar 2024"
-            des="Developed responsive web pages with login and signup functionalities, incorporating attractive UI designs using gradient backgrounds and CSS decorations. Implemented form validation to enhance user experience and connected front-end forms to backend systems for user authentication. Created and deployed a professional website featuring social media integration, SEO optimization, and interactive elements like hover effects and animations. Managed project versions and hosted projects on GitHub and free web hosting platforms."
+            result="Jan(2024)-Mar(2024)"
+            des="Developed and deployed multiple web applications using Django, implementing secure authentication systems, session handling, and role-based access control. Built responsive front-end interfaces with HTML5, CSS3, and JavaScript, integrating them with Django views and templates. Implemented form validation at both client and server levels, connected forms to backend logic for database operations, and optimized query performance using Django ORM features."
           />
         </div>
       </div>
