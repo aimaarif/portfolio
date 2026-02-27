@@ -15,35 +15,36 @@ const Features = () => {
       <Title title="Features" des="My Expertise" />
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 xl:gap-10">
         <Card
-          title="Backend Development"
-          des="I build robust, secure, and scalable server-side systems using Python, Django, and Firebase, ensuring smooth communication between applications, databases, and APIs. From designing application architecture to optimizing performance, I make sure everything runs efficiently behind the scenes."
-         
+          title="Backend & Automation Engineering"
+          des="I design and operate scalable backend systems and automation pipelines using Node.js, TypeScript, Python, and PostgreSQL. My work focuses on event-driven architectures, background jobs, retries, failure recovery, and production-grade APIs."
         />
         <Card
-          title="AI & Automation"
-          des="I develop AI-powered solutions and automate workflows using Python, including web scraping for data collection and processing. These solutions save time, improve efficiency, and help turn raw data into actionable insights."
-          icon={<AiFillAppstore />}
+          title="AI-Driven Workflow Automation"
+          des="I build AI-powered automation systems that handle content generation, rewrites, approvals, publishing, and reporting. These workflows run on schedules or events, eliminating manual effort and significantly improving speed and efficiency."
         />
         <Card
-          title="DataBase Management"
-          des="I design, manage, and optimize databases using MySQL and PostgreSQL, ensuring data is well-structured, secure, and quickly accessible. I also work with complex queries and database optimization for high performance."
-          icon={<SiProgress />}
-        />
-        
-        <Card
-          title="Version Control"
-          des="I use Git to manage code efficiently, track changes, and collaborate effectively with teams. My workflow ensures clean, organized code and smooth integration of new features without disrupting existing systems."
-          icon={<SiAntdesign />}
+          title="Event-Driven Systems & Job Queues"
+          des="I develop reliable background processing systems using BullMQ and Redis, managing long-running tasks, retries, scheduling, and monitoring to ensure high success rates in production environments."
         />
         <Card
-          title="Deployment & Hosting"
-          des="I deploy and maintain web applications on various hosting platforms, configure web servers, manage DNS, and ensure security. My focus is on reliable uptime, fast performance, and smooth updates."
-          icon={<FaGlobe />}
+          title="Database & Data Engineering"
+          des="I design, manage, and optimize relational databases using PostgreSQL and MySQL. My focus is on structured data pipelines, query optimization, data integrity, and secure, high-performance storage."
         />
         <Card
-          title="Problem Solving & Communication"
-          des="I identify problems quickly, design effective solutions, and communicate ideas clearly. Whether working solo or in a team, I ensure smooth coordination and successful project delivery."
-          icon={<FaMobile />}
+          title="Web Scraping & Data Collection"
+          des="I build robust web scraping systems using Python to extract structured data from static and JavaScript-heavy websites, handling rate limiting, IP blocking, proxy rotation, headless browsers, and API integrations."
+        />
+        <Card
+          title="Full Stack Development"
+          des="I develop full-stack web applications using Django, React, JavaScript, HTML, and CSS, ensuring clean architecture, responsive interfaces, and seamless frontend-backend integration."
+        />
+        <Card
+          title="DevOps, Deployment & Infrastructure"
+          des="I deploy and manage production systems using Docker, background workers, and environment-based configurations, focusing on uptime, monitoring, logging, and smooth, reliable releases."
+        />
+        <Card
+          title="Version Control & Collaboration"
+          des="I use Git for structured version control, clean commit histories, and effective collaboration, enabling safe feature development and maintenance in fast-moving production systems."
         />
       </div>
     </section>

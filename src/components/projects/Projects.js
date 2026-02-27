@@ -1,6 +1,6 @@
 import React from 'react'
 import Title from '../layouts/Title'
-import { book, ecom, a4, fertify, event, scrape } from "../../assets/index";
+import { book, ecom, a4, fertify, event, scrape, zamxpress } from "../../assets/index";
 import ProjectsCard from './ProjectsCard';
 
 const Projects = () => {
@@ -16,7 +16,15 @@ const Projects = () => {
         />
       </div>
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 xl:gap-14">
-      <ProjectsCard
+      
+        <ProjectsCard
+          title="Event Collab"
+          des="Built a Flutter-based event management platform with role-based access control among organizers, attendees, sponsors, vendors, and volunteers. Integrated AI-powered event recommendations for attendees, AI-generated event descriptions to help organizers create high-quality listings quickly, and an AI chatbot addressing modern needs for personalization, automation, and real-time stakeholder collaboration."
+          src={event}
+          githubLink="https://github.com/aimaarif/Event-Collab"
+          liveLink=""
+        />
+        <ProjectsCard
           title="Web Scraping Automation Suite"
           des="Developed a collection of specialized web scraping scripts to automate data collection from multiple real estate, auction, and business listing platforms. These tools extract and process structured information such as property details, company profiles, jewelry business data, car auction listings, and realtor contact verification."
           src={scrape}
@@ -30,35 +38,28 @@ const Projects = () => {
           githubLink=""
           liveLink="https://stouaf.com/"
         />
+        
+        
         <ProjectsCard
-          title="Event Collab"
-          des="Developed a full-featured Flutter application to streamline event participation and enhance collaboration between stakeholders such as organizers, attendees, sponsors, vendors, and volunteers. Addressed the lack of unified platforms by implementing role-based onboarding and dynamic access control, enabling each stakeholder to interact meaningfully within their scope."
-          src={event}
-          githubLink="https://github.com/aimaarif/Event-Collab"
-          liveLink=""
-        />
-        <ProjectsCard
-          title="A4 Studio"
-          des="This art gallery platform, built with Django, offers a curated collection of images organized into various themes. Users can browse, explore, and download images, add them to their wishlist, and leave reviews. The platform also allows users to upload their own artwork, view details about each image, and mark other users as favorites.
-          "
-          src={a4}
-          githubLink="https://www.github.com/aimaarif/A4-STUDIO"
-          liveLink=""
-        />
-        <ProjectsCard
-          title="Agriculture Blog Platform"
+          title="Fertify Consultants"
           des="Developed a structured blog platform with category-based navigation for agricultural content. Implemented a user-friendly CMS for content creation and management. Delivered a responsive, SEO-optimized, and scalable architecture."
           src={fertify}
           githubLink="https://github.com/aimaarif/Fertify-Consultants"
           liveLink="https://fertifyconsultants.com"
         />
         <ProjectsCard
-          title="Book Reommendation  system"
-          des="Built a recommendation system by utilizing machine learning approaches like embedding matrix and term 
-          frequency to get auto recommendations. Users just simply need to rate some books and will start getting 
-          the recommendations."
-          src={book}
-          githubLink="https://www.github.com/aimaarif/Books-Recommendation-system"
+          title="Zam Express"
+          des="Built and deployed a logistics web platform for Zam Express, implementing a structured frontend architecture with reusable components and optimized layouts. Focused on usability, performance, and clarity of information to effectively present international shipping services, transparent pricing, freight options, and customer support for a global user base."
+          src={zamxpress}
+          githubLink="https://github.com/aimaarif/Zam-Express"
+          liveLink="https://zamxpress.com"
+        />
+        <ProjectsCard
+          title="A4 Studio"
+          des="This art gallery is a social platform, built with Django, offers a curated collection of artworks organized into various themes. Users can browse, explore, download and add them to their wishlist, and leave reviews. The platform also allows users to create profiles upload their own artwork and interact with other users.
+          "
+          src={a4}
+          githubLink="https://www.github.com/aimaarif/A4-STUDIO"
           liveLink=""
         />
       </div>

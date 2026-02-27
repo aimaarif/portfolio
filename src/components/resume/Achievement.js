@@ -16,6 +16,18 @@ const Achievement = () => {
         </div>
         <div className="mt-3 lgl:mt-6 w-full h-[700px] border-l-[6px] border-l-black border-opacity-30 flex flex-col gap-5">
           <ResumeCard
+            title="Google IT Automation with Python"
+            subTitle="Meta"
+            result="Jan, 2026"
+            des="Learned to automate IT workflows using Python, including scripting, system administration, task automation, and troubleshooting at scale using Git and cloud concepts."
+          />
+          <ResumeCard
+            title="Google Data Analytics Specialization"
+            subTitle="Meta"
+            result="Oct, 2025"
+            des="Gained hands-on experience in data cleaning, analysis, and visualization using spreadsheets, SQL, and data analytics workflows to derive actionable insights."
+          />
+          <ResumeCard
             title="The Full Stack"
             subTitle="Meta"
             result="Jan, 2024"

@@ -27,7 +27,11 @@ const LeftBanner = () => {
           />
         </h2>
         <p className="text-base font-bodyFont leading-6 tracking-wide text-center">
-        <div class="mx-50 max-w-xl mx-auto text-center text-justify">I design and build scalable, secure, and user-focused digital solutions using modern web technologies. My work spans from AI-powered solutions and data automation through web scraping to full-fledged web platforms—always delivered with clean, maintainable code. Whether collaborating with teams or working directly with clients, I focus on solving real problems, driving measurable impact, and continuously expanding my expertise.</div>
+       <div
+          style={{textAlign: "justify", textAlignLast: "center", maxWidth: "36rem", margin: "0 auto", }}
+        >
+          I am a Full Stack Engineer focused on building complete, production-grade applications and automation systems. I build and maintain complete products from developing user-facing web applications to designing scalable backend architectures and production-ready automation pipelines.
+        </div>
         </p>
       </div>
       <div className="flex flex-col xl:flex-row gap-6 lgl:gap-0 justify-between">
