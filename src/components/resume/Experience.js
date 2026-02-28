@@ -11,21 +11,35 @@ const Experience = () => {
     >
       <style>
         {`
+          @media (max-width: 758px) {
+            .smsc-h {
+              height: 1100px !important;
+            }
+          }
+          @media (max-width: 658px) {
+            .smsc-h {
+              height: 1300px !important;
+            }
+          }
+          
           @media (max-width: 458px) {
             .smsc-h {
               height: 1500px !important;
             }
           }
-            @media (max-width: 658px) {
+
+          @media (max-width: 370px) {
             .smsc-h {
-              height: 1300px !important;
+              height: 1650px !important;
             }
           }
-            @media (max-width: 758px) {
+
+          @media (max-width: 340px) {
             .smsc-h {
-              height: 1100px !important;
+              height: 1750px !important;
             }
           }
+          
         `}
       </style>
       <div>
