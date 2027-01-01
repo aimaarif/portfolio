@@ -8,6 +8,7 @@ import Navbar from "./components/navbar/Navbar";
 import Projects from "./components/projects/Projects";
 import Resume from "./components/resume/Resume";
 import Testimonial from "./components/tesimonial/Testimonial";
+import Blog from './Blog';
 
 function App() {
   return (
@@ -23,6 +24,7 @@ function App() {
         <ContactLeft />
         <Footer />
         <FooterBottom />
+        <Blog />
       </div>
     </div>
   );
