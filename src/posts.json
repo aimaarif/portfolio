@@ -1,1 +1,9 @@
-{ "posts": [] }
+{
+  "posts": [
+    {
+      "title": "Test blog",
+      "date": "2027-01-01",
+      "body": "test 123"
+    }
+  ]
+}
